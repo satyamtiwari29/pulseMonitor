@@ -1,0 +1,94 @@
+
+:root {
+  /* Brand */
+  --pm-primary: #4F46E5;
+  --pm-primary-dark: #4338CA;
+  --pm-primary-light: #EEF0FF;
+  --pm-secondary: #2563EB;
+  --pm-accent: #7C3AED;
+
+  /* Background */
+  --pm-page-bg: #F5F6FF;
+  --pm-surface: #FFFFFF;
+  --pm-surface-secondary: #FAFBFF;
+  --pm-sidebar-bg: #EEF0FF;
+
+  /* Text */
+  --pm-heading: #11183B;
+  --pm-text: #334155;
+  --pm-muted: #64748B;
+  --pm-placeholder: #94A3B8;
+  --pm-white: #FFFFFF;
+
+  /* Status */
+  --pm-success: #10B981;
+  --pm-danger: #EF4444;
+  --pm-warning: #F59E0B;
+
+  /* Borders */
+  --pm-border: #E2E8F0;
+  --pm-border-focus: #6366F1;
+
+  /* Typography */
+  --pm-font-family: Arial, Helvetica, sans-serif;
+
+  --pm-font-xs: 12px;
+  --pm-font-sm: 14px;
+  --pm-font-base: 16px;
+  --pm-font-lg: 18px;
+  --pm-font-xl: 20px;
+  --pm-font-2xl: 24px;
+  --pm-font-3xl: 30px;
+  --pm-font-4xl: 36px;
+
+  --pm-font-normal: 400;
+  --pm-font-medium: 500;
+  --pm-font-semibold: 600;
+  --pm-font-bold: 700;
+
+  /* Radius */
+  --pm-radius-sm: 8px;
+  --pm-radius-md: 12px;
+  --pm-radius-lg: 16px;
+  --pm-radius-xl: 24px;
+  --pm-radius-full: 9999px;
+
+  /* Shadows */
+  --pm-shadow-sm: 0 2px 8px rgba(79, 70, 229, 0.06);
+  --pm-shadow-md: 0 8px 24px rgba(79, 70, 229, 0.10);
+  --pm-shadow-lg: 0 15px 60px rgba(79, 70, 229, 0.12);
+
+  /* Spacing */
+  --pm-spacing-xs: 4px;
+  --pm-spacing-sm: 8px;
+  --pm-spacing-md: 16px;
+  --pm-spacing-lg: 24px;
+  --pm-spacing-xl: 32px;
+  --pm-spacing-2xl: 48px;
+
+  /* Transition */
+  --pm-transition: 200ms ease-in-out;
+}
+
+/* Dark theme */
+
+[data-theme="dark"] {
+  --pm-page-bg: #0B1120;
+  --pm-surface: #111827;
+  --pm-surface-secondary: #172033;
+  --pm-sidebar-bg: #0F172A;
+
+  --pm-heading: #F8FAFC;
+  --pm-text: #CBD5E1;
+  --pm-muted: #94A3B8;
+  --pm-placeholder: #64748B;
+
+  --pm-border: #273449;
+  --pm-border-focus: #818CF8;
+
+  --pm-primary-light: #25215B;
+
+  --pm-shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.15);
+  --pm-shadow-md: 0 8px 24px rgba(0, 0, 0, 0.20);
+  --pm-shadow-lg: 0 15px 60px rgba(0, 0, 0, 0.30);
+}
